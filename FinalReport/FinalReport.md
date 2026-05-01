@@ -2,9 +2,9 @@
 
 ### Team
 
+- **Ashish Ghaytadak:** ashishghaytadak 
 - **Walker Oettl:** Whoettl-g  
-- **Karan Salunkhe:** karansalunkhe21  
-- **Ashish Ghaytadak:** ashishghaytadak  
+- **Karan Salunkhe:** karansalunkhe21   
 - **Rafe Burns:** rafeburns  
 - **Ricky Wan:** rickwan102
 
